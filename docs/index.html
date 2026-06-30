@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scraped Data Dashboard — Web Scraping Portfolio</title>
+  <meta name="description" content="Live dashboard built on 1,000 products scraped, cleaned, and visualised — a web scraping & data automation portfolio demo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Web Scraping &amp; Data Automation</p>
+      <h1>From messy websites to clean, usable data.</h1>
+      <p class="lede">
+        This dashboard is built on <strong id="hero-count">1,000</strong> products
+        scraped, cleaned, and structured by an automated Python pipeline — the same
+        process I run for clients, delivered here as a live interface.
+      </p>
+      <div class="hero-links">
+        <a class="btn" href="https://github.com/denisrhz" target="_blank" rel="noopener">View the code on GitHub →</a>
+        <span class="hero-note">Data source: public scraping sandbox (books.toscrape.com)</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="stats" id="stats" aria-label="Summary statistics"></section>
+
+    <section class="panels">
+      <div class="panel">
+        <h2>Price distribution</h2>
+        <div class="bars" id="price-bands"></div>
+      </div>
+      <div class="panel">
+        <h2>Rating breakdown</h2>
+        <div class="bars" id="ratings"></div>
+      </div>
+    </section>
+
+    <section class="panel table-panel">
+      <div class="table-head">
+        <h2>Product catalogue</h2>
+        <input id="search" type="search" placeholder="Filter by title…" aria-label="Filter products by title" />
+      </div>
+      <div class="table-scroll">
+        <table id="table">
+          <thead>
+            <tr>
+              <th data-sort="title">Title</th>
+              <th data-sort="price" class="num">Price</th>
+              <th data-sort="rating" class="num">Rating</th>
+              <th data-sort="in_stock">Stock</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p class="table-foot"><span id="shown">0</span> of <span id="total">0</span> products shown</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Built by a Python &amp; full-stack developer specialising in web scraping and automation.
+       Need data extracted, cleaned, and delivered? <a href="https://github.com/denisrhz" target="_blank" rel="noopener">Get in touch on GitHub.</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
