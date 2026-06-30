@@ -1,5 +1,8 @@
 # Web Scraping & Data Automation — Portfolio
 
+**🔗 Live demo dashboard: https://denisrhz.github.io/web-scraping-portfolio/**
+— built on 1,000 products scraped and cleaned by the pipeline below.
+
 Three self-contained demos showing how I extract, clean, and deliver web data.
 Each runs against a **public scraping sandbox** (`toscrape.com`), so everything is
 safe and legal to run — only the URL and selectors change for a real client.
